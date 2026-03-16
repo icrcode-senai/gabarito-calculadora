@@ -59,3 +59,34 @@ function subtrair() {
     exibirResultado(resultado);
 }
 
+// Função para realizar multiplicação
+function multiplicar() {
+    let valores = obterValores();
+
+    if (valores === null) {
+        return;
+    }
+
+    let resultado = valores.n1 * valores.n2;
+    exibirResultado(resultado);
+}
+
+// Função para realizar divisão
+function dividir() {
+    let valores = obterValores();
+
+    if (valores === null) {
+        return;
+    }
+
+    // Validar divisão por zero
+    if (valores.n2 === 0) {
+        alert("Não é possível dividir por zero!");
+        return;
+    }
+
+    let resultado = valores.n1 / valores.n2;
+    exibirResultado(resultado);
+}
+
+
