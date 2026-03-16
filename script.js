@@ -89,4 +89,23 @@ function dividir() {
     exibirResultado(resultado);
 }
 
+// Função para limpar os campos
+function limpar() {
+    document.getElementById("numero1").value = "";
+    document.getElementById("numero2").value = "";
+    document.getElementById("resultado").textContent = "0";
+    document.getElementById("numero1").focus();
+}
 
+// Permitir calcular pressionando Enter
+document.addEventListener("DOMContentLoaded", function () {
+    let inputs = document.querySelectorAll("input");
+
+    inputs.forEach(input => {
+        input.addEventListener("keypress", function (event) {
+            if (event.key === "Enter") {
+                somar(); // Realiza a soma por padrão ao pressionar Enter
+            }
+        });
+    });
+});
