@@ -22,4 +22,16 @@ function obterValores() {
     return { n1, n2 };
 }
 
+// Função para exibir o resultado
+function exibirResultado(resultado) {
+    let elementoResultado = document.getElementById("resultado");
+
+    // Verificar se o resultado é um número inteiro ou decimal
+    if (Number.isInteger(resultado)) {
+        elementoResultado.textContent = resultado;
+    } else {
+        // Arredondar para 2 casas decimais
+        elementoResultado.textContent = resultado.toFixed(2);
+    }
+}
 
