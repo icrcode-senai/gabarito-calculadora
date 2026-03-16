@@ -1,0 +1,25 @@
+// Função para capturar e validar os valores de entrada
+function obterValores() {
+    let valor1 = document.getElementById("numero1").value;
+    let valor2 = document.getElementById("numero2").value;
+
+    // Validar se os campos estão vazios
+    if (valor1 === "" || valor2 === "") {
+        alert("Por favor, preencha os dois campos com números!");
+        return null;
+    }
+
+    // Converter para número
+    let n1 = parseFloat(valor1);
+    let n2 = parseFloat(valor2);
+
+    // Validar se os valores são números válidos
+    if (isNaN(n1) || isNaN(n2)) {
+        alert("Por favor, insira apenas números válidos!");
+        return null;
+    }
+
+    return { n1, n2 };
+}
+
+
