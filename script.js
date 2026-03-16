@@ -35,3 +35,27 @@ function exibirResultado(resultado) {
     }
 }
 
+// Função para realizar soma
+function somar() {
+    let valores = obterValores();
+
+    if (valores === null) {
+        return;
+    }
+
+    let resultado = valores.n1 + valores.n2;
+    exibirResultado(resultado);
+}
+
+// Função para realizar subtração
+function subtrair() {
+    let valores = obterValores();
+
+    if (valores === null) {
+        return;
+    }
+
+    let resultado = valores.n1 - valores.n2;
+    exibirResultado(resultado);
+}
+
